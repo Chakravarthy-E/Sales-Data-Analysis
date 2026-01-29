@@ -68,17 +68,6 @@ The dataset contains fictional sales data created for learning and practice purp
 - Targeted strategies in high-performing regions such as the South can boost sales further.
 - Investigating seasonal dips can help in better sales forecasting.
 
----
-
-## 📂 Project Structure
-sales-data-analysis/
-├── data/
-│ └── sales_data.csv
-├── analysis/
-│ └── sales_analysis.xlsx
-├── screenshots/
-└── README.md
-
 
 ---
 
